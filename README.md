@@ -29,13 +29,13 @@
 ## Aperçu du tableau de bord Power BI
 
 ### Indicateurs globaux du portefeuille
-![KPIs globaux Dalma](images/kpis_portefeuille.jpeg)
+![KPIs globaux Dalma](kpis_portefeuille.jpeg)
 
 ### Réclamations, remboursements et délai de traitement
-![Réclamations et évolution mensuelle](images/reclamations_evolution.jpeg)
+![Réclamations et évolution mensuelle](reclamations_evolution.jpeg)
 
 ### Analyse comparative Chats vs Chiens
-![Analyse comparative par espèce](images/analyse_chats_chiens.jpeg)
+![Analyse comparative par espèce](analyse_chats_chiens.jpeg)
 
 ## Outils et technologies
 - **R** : nettoyage, harmonisation des dates, contrôle des plafonds et calcul des indicateurs techniques
